@@ -1,0 +1,20 @@
+version: "1.0.0"
+display_name: "印染设备招投标商机查询"
+display_name_en: "Dyeing and Finishing Equipment Tender Search"
+short_description: "印染设备招中标首页快查，核验工艺机型、幅宽容量、能源环保、交付验收与价格口径"
+description: "查询前处理、染色、印花、蒸化水洗、烘燥定形、预缩、涂层及印染生产线等设备招中标线索。默认全国近30天第1页，按需核验织物或纱线对象、加工形态、幅宽容量、速度温压、浴比与给液、自动配液、能源介质、环保安全、安装验收及价格口径；区分主机、成套线、实验室设备、辅助系统、改造维保和二手设备，不把纺纱、织造、单纯污水工程或染化料采购默认归入。分析默认近6个月并披露样本边界，不把关键词命中当确定可投商机。"
+default_prompt: "使用 $dyeing-finishing-equipment-procurement-radar 查询印染设备招投标商机，默认全国近30天第1页，按需核验工艺段、机型配置、幅宽容量、能源环保、交付验收和价格口径。"
+examples_zh:
+- "查询浙江近30天印染设备招投标商机，先展示第1页，按前处理、染色、印花、定形和后整理设备分类。"
+- "核验我提供的印染设备采购公告，整理加工对象、机型配置、幅宽容量、速度温压、浴比给液、自动配液、能源环保、安装验收和价格口径。"
+- "分析印染设备招中标情况，未指定时间时默认近6个月，区分单机、成套生产线、实验室设备、改造维保和辅助系统，并说明样本覆盖与金额可比性限制。"
+examples_en:
+- "Find dyeing and finishing equipment tender opportunities in Zhejiang from the past 30 days, starting with page one and grouping pretreatment, dyeing, printing, heat-setting and finishing equipment."
+- "Check my dyeing and finishing equipment procurement notice for stated textile application, machine configuration, width or capacity, speed, temperature and pressure, liquor ratio or application method, automatic dosing, utilities, environmental scope, installation, acceptance and price basis."
+- "Analyze dyeing and finishing equipment tenders and awards, defaulting to the past six calendar months when unspecified, separating standalone machines, complete lines, laboratory equipment, retrofit or maintenance, and auxiliaries while disclosing sample coverage and amount comparability limits."
+interface:
+  display_name: "印染设备招投标商机查询"
+  short_description: "印染设备招中标首页快查，核验工艺机型、幅宽容量、能源环保、交付验收与价格口径"
+  icon_small: "./assets/icon.png"
+  icon_large: "./assets/icon.svg"
+  default_prompt: "使用 $dyeing-finishing-equipment-procurement-radar 查询印染设备招投标商机，默认全国近30天第1页，按需核验工艺段、机型配置、幅宽容量、能源环保、交付验收和价格口径。"
